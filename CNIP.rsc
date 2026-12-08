@@ -1,5 +1,5 @@
 # 中国IP地址列表
-# 生成时间（北京时间）: 2026-12-07 06:37:43 CST
+# 生成时间（北京时间）: 2026-12-08 12:47:59 CST
 /ip firewall address-list
 add address=1.0.1.0/24 comment="China" list=IP2Location 
 add address=1.0.2.0/23 comment="China" list=IP2Location 
@@ -886,6 +886,9 @@ add address=61.14.60.0/24 comment="China" list=IP2Location
 add address=61.14.212.0/22 comment="China" list=IP2Location 
 add address=61.14.216.0/21 comment="China" list=IP2Location 
 add address=61.14.240.0/21 comment="China" list=IP2Location 
+add address=61.15.192.0/24 comment="China" list=IP2Location 
+add address=61.15.194.0/23 comment="China" list=IP2Location 
+add address=61.15.197.0/24 comment="China" list=IP2Location 
 add address=61.28.0.0/17 comment="China" list=IP2Location 
 add address=61.28.195.0/24 comment="China" list=IP2Location 
 add address=61.28.196.0/24 comment="China" list=IP2Location 
